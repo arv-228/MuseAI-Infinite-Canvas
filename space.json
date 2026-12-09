@@ -1,0 +1,8 @@
+{
+  "entry": "client/dist/index.html",
+  "managedCronJobs": [],
+  "name": "无限画布",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "wu-xian-hua-bu"
+}

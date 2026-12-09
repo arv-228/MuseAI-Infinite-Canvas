@@ -1,0 +1,107 @@
+/* 无限画布 — dark studio workbench theme (matches the reference project's
+   dark canvas look in both system modes). */
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+}
+
+:root {
+  color-scheme: dark;
+  --bg: #16140f;
+  --surface: #201d17;
+  --surface-alt: #29241c;
+  --text: #ece5d8;
+  --dim: #a79c88;
+  --border: #3a352b;
+  --accent: #e8a33d;
+  --on-accent: #1a1408;
+  --accent-ink: #1a1408;
+  --teal: #6fa08e;
+  --danger: #d06a45;
+  --radius: 10px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-alt);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@layer base {
+  html,
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family:
+      system-ui, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei",
+      "Noto Sans SC", sans-serif;
+    overscroll-behavior: none;
+  }
+  button,
+  [role="button"],
+  select,
+  summary,
+  input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2rem;
+  }
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #453e31;
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+}
+
+.font-mono-x {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+@keyframes wxhb-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+.wxhb-busy-dot {
+  animation: wxhb-pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes wxhb-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.wxhb-spinner {
+  width: 22px;
+  height: 22px;
+  border-radius: 9999px;
+  border: 3px solid rgba(232, 163, 61, 0.25);
+  border-top-color: var(--accent);
+  animation: wxhb-spin 0.8s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .wxhb-spinner,
+  .wxhb-busy-dot {
+    animation: none;
+  }
+}

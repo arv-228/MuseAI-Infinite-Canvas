@@ -1,0 +1,5 @@
+.bun-cache/
+client/dist/
+client/dist-cvm/
+server/dist/
+.space-build/

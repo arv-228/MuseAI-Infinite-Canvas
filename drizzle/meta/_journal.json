@@ -1,0 +1,111 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1795064982871,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1795064982871,
+      "tag": "0002_canvas_tables_replace_entries",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1795066211733,
+      "tag": "0003_add_gallery_library_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1795068279087,
+      "tag": "0004_add_skills_identities_interactive_stories",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1795075469294,
+      "tag": "0005_add_generation_job_note",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1795077984388,
+      "tag": "0006_add_generation_job_spec_audit",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1795080802938,
+      "tag": "0007_add_bible_lock_version_and_keyframe_checks",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1795085401590,
+      "tag": "0008_add_keyframe_check_makeup_and_face_scores",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1795258863634,
+      "tag": "0009_drop_bible_add_card_template",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1795338594869,
+      "tag": "0010_add_pan_source_cache",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1795343361490,
+      "tag": "0011_add_case_cards_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "6",
+      "when": 1795425821528,
+      "tag": "0012_add_face_swap_jobs_table",
+      "breakpoints": true
+    },
+    {
+      "idx": 12,
+      "version": "6",
+      "when": 1795689606867,
+      "tag": "0013_add_identity_anchors",
+      "breakpoints": true
+    },
+    {
+      "idx": 13,
+      "version": "6",
+      "when": 1795856263917,
+      "tag": "0014_add_gallery_local_blob_storage",
+      "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "6",
+      "when": 1796798227027,
+      "tag": "0015_delete_derived_male_portrait_gallery_rows",
+      "breakpoints": true
+    }
+  ]
+}

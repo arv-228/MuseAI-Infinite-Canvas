@@ -1,0 +1,21 @@
+# Dependencies and build output
+node_modules/
+.space-build/
+.space-build-cvm/
+client/dist/
+client/dist-cvm/
+server/dist/
+server/.generated/
+*.tsbuildinfo
+.bun-cache/
+
+# Runtime data — never commit: canvas projects, media, credentials
+app.db
+app.db-shm
+app.db-wal
+blobs/
+.generated-media/
+.harness/
+audits/
+.env
+.env.*
